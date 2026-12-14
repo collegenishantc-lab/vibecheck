@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+# big generated data (rebuilt by src.data_prep / src.features)
+data/*.parquet
+# hidden listener-test answer key
+results/listener_key_HIDDEN.csv

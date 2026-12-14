@@ -1,0 +1,13 @@
+{
+  "_note": "8 LOCKED final prompts. Expected moods written before either matcher was built. Do not tune on these. src.evaluate refuses to score them twice.",
+  "prompts": [
+    {"prompt": "late night coding session, need to concentrate", "expected": ["focus"]},
+    {"prompt": "getting ready for a night out with my friends", "expected": ["hype"]},
+    {"prompt": "mellow but productive afternoon at the library", "expected": ["chill", "focus"]},
+    {"prompt": "melancholy and sleepy on a cold night", "expected": ["sad", "sleep"]},
+    {"prompt": "lazy beach afternoon", "expected": ["chill"]},
+    {"prompt": "furious that I lost my final", "expected": ["angry"]},
+    {"prompt": "missing someone who moved away", "expected": ["sad"]},
+    {"prompt": "winding down before bed", "expected": ["sleep"]}
+  ]
+}

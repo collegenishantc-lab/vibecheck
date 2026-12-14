@@ -1,0 +1,15 @@
+{
+  "_note": "10 practice (dev) prompts used for all tuning. Expected moods were written before either matcher was built. Prompts quoted in the report are exact; the others are reconstructed to match the report's description (all six moods, one mixed-mood prompt, four prompts with no mood word or slang).",
+  "prompts": [
+    {"prompt": "pregame before the football game", "expected": ["hype"]},
+    {"prompt": "chill but focused", "expected": ["chill", "focus"]},
+    {"prompt": "main character energy walking to class", "expected": ["hype"]},
+    {"prompt": "stuck in traffic and annoyed", "expected": ["angry"]},
+    {"prompt": "studying for my chem exam", "expected": ["focus"]},
+    {"prompt": "crying over a breakup", "expected": ["sad"]},
+    {"prompt": "trying to fall asleep", "expected": ["sleep"]},
+    {"prompt": "relaxing sunday morning", "expected": ["chill"]},
+    {"prompt": "rainy day staring out the window", "expected": ["sad"]},
+    {"prompt": "3am and my brain won't shut off", "expected": ["sleep"]}
+  ]
+}
